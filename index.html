@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xingming Li</title>
+  <meta name="description" content="Homepage of Xingming Li. Research on trustworthy multimodal large language models.">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Xingming Li">
+  <meta property="og:description" content="Research on trustworthy multimodal large language models.">
+  <meta property="og:url" content="https://lixingming18.github.io/">
+  <link rel="canonical" href="https://lixingming18.github.io/">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <nav aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#news">News</a>
+    <a href="#publications">Publications</a>
+  </nav>
+</header>
+
+<div class="page">
+
+  <aside class="profile">
+    <img class="photo" src="images/photo.jpg" alt="Xingming Li" width="480" height="480">
+    <div class="who">
+      <h1>Xingming Li</h1>
+      <p>Ph.D. Student<br>National University of Defense Technology</p>
+    </div>
+    <ul class="links">
+      <li><a href="mailto:lixingming@nudt.edu.cn">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" d="M1.7 3.2h12.6v9.6H1.7zM1.9 3.5 8 8.6l6.1-5.1"/></svg>Email</a></li>
+      <li><a href="https://scholar.google.com/citations?user=OiW15TwAAAAJ&amp;hl=en" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.8.4 6 8 10.2 14 6.9v4.3h1.3V6zM3.2 8.8v2.7c0 1.1 2.1 2.4 4.8 2.4s4.8-1.3 4.8-2.4V8.8L8 11.5z"/></svg>Google Scholar</a></li>
+      <li><a href="https://github.com/Lixingming18" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg>GitHub</a></li>
+      <li><a href="https://huggingface.co/Vesper-l" target="_blank" rel="noopener">
+        <span class="emoji" aria-hidden="true">🤗</span>Hugging Face</a></li>
+    </ul>
+  </aside>
+
+  <main>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>I am a Ph.D. student at the National University of Defense Technology. My research is on <b>trustworthy multimodal large language models</b>: when a model gets the answer right, can it also show the right evidence?</p>
+      <p>I check whether the evidence behind a correct answer is <b>faithful</b> to the image (<a href="#rsfaith-bench">ICLR&nbsp;2027</a>), trace which source a model follows when image, text and its own knowledge <b>conflict</b> (<a href="#seeing-the-conflict">AAAI&nbsp;2027</a>, <a href="#calrd">IJCAI&nbsp;2026</a>), and detect <b>hallucinations</b> with fewer samples (<a href="#hallucination-detection">AAAI&nbsp;2026 Oral</a>). I also work on <b>post-training</b> for language models and on testing them in real settings, from nautical charts to preschool classrooms.</p>
+    </section>
+
+    <section id="news">
+      <h2>News</h2>
+      <ul class="news">
+        <li><time datetime="2026-12">Dec 2026</time><span><a href="#rsfaith-bench">Right, but Can You Show It?</a> is accepted to <b>ICLR 2027</b>. Code and data are released.</span></li>
+        <li><time datetime="2026-12">Dec 2026</time><span><a href="#seeing-the-conflict">Seeing the Conflict, Choosing Wrong</a> (<b>AAAI 2027</b>) is on arXiv, with the KC-Triad dataset.</span></li>
+        <li><time datetime="2026-09">Sep 2026</time><span><a href="#stembind">StemBind</a> is accepted to <b>NeurIPS 2026</b>.</span></li>
+        <li><time datetime="2026-05">May 2026</time><span><a href="#avspo">Advantage Collapse in GRPO</a> is accepted to <b>ICML 2026</b>.</span></li>
+        <li><time datetime="2026-04">Apr 2026</time><span><a href="#calrd">MLLMs Get It Right, Then Get It Wrong</a> is accepted to <b>IJCAI 2026</b>.</span></li>
+        <li><time datetime="2026-03">Mar 2026</time><span><a href="#interaction2eval">When AI Meets Early Childhood Education</a> (<b>AIED 2026</b>) is on arXiv.</span></li>
+        <li><time datetime="2026-02">Feb 2026</time><span><a href="#enc-bench">ENC-Bench</a> is accepted to <b>CVPR 2026</b> (Highlight).</span></li>
+        <li><time datetime="2025-11">Nov 2025</time><span><a href="#hallucination-detection">Efficient Hallucination Detection</a> is accepted to <b>AAAI 2026</b> (Oral).</span></li>
+      </ul>
+    </section>
+
+    <!-- To add a paper, copy one <article> block. Without a figure, drop the image link and use class="paper plain". -->
+    <section id="publications">
+      <h2>Publications</h2>
+
+      <article class="paper" id="rsfaith-bench">
+        <a class="figure" href="https://github.com/Lixingming18/RSFaith-Bench" target="_blank" rel="noopener"><img src="images/rsfaith-bench.webp" width="798" height="510" alt="A model names the right ship type but supports it with a reversed relation and a fabricated object"></a>
+        <div>
+          <h3><a href="https://github.com/Lixingming18/RSFaith-Bench" target="_blank" rel="noopener">Right, but Can You Show It? Correct Answers from Multimodal LLMs Rarely Come with Faithful Evidence</a></h3>
+          <p class="authors"><b>Xingming Li</b>, Qiyao Sun, Ao Cheng, Xixiang He, Xuanyu Ji, Qingyong Hu</p>
+          <p class="venue"><b>ICLR 2027</b></p>
+          <p class="more"><a href="https://github.com/Lixingming18/RSFaith-Bench" target="_blank" rel="noopener">Code</a> <a href="https://huggingface.co/datasets/Vesper-l/RSFaith-Bench" target="_blank" rel="noopener">Dataset</a></p>
+        </div>
+      </article>
+
+      <article class="paper" id="seeing-the-conflict">
+        <a class="figure" href="https://arxiv.org/abs/2612.12306" target="_blank" rel="noopener"><img src="images/seeing-the-conflict.webp" width="812" height="510" loading="lazy" alt="Direct answering and explicit reasoning give different answers when the image conflicts with prior knowledge"></a>
+        <div>
+          <h3><a href="https://arxiv.org/abs/2612.12306" target="_blank" rel="noopener">Seeing the Conflict, Choosing Wrong: Diagnosing Explicit Reasoning Under Multimodal Knowledge Conflict</a></h3>
+          <p class="authors"><b>Xingming Li</b>, Xixiang He, Qiyao Sun, Ao Cheng, Xuanyu Ji, Qingyong Hu</p>
+          <p class="venue"><b>AAAI 2027</b></p>
+          <p class="more"><a href="https://arxiv.org/abs/2612.12306" target="_blank" rel="noopener">Paper</a> <a href="https://huggingface.co/datasets/Vesper-l/KC-Triad" target="_blank" rel="noopener">Dataset</a></p>
+        </div>
+      </article>
+
+      <article class="paper" id="stembind">
+        <a class="figure" href="https://arxiv.org/abs/2606.00148" target="_blank" rel="noopener"><img src="images/stembind.webp" width="768" height="510" loading="lazy" alt="StemBind benchmark: nine visual operations probed at the perception, rule and full-item levels"></a>
+        <div>
+          <h3><a href="https://arxiv.org/abs/2606.00148" target="_blank" rel="noopener">StemBind: When MLLMs Get Lost Between Rules and Instances in Abstract Visual Reasoning</a></h3>
+          <p class="authors">Xixiang He, Baiqi Wu, <b>Xingming Li</b>, Ao Cheng, Qiyao Sun, Xuanyu Ji, Qingyong Hu</p>
+          <p class="venue"><b>NeurIPS 2026</b>, Evaluations and Datasets Track</p>
+          <p class="more"><a href="https://arxiv.org/abs/2606.00148" target="_blank" rel="noopener">Paper</a> <a href="https://hexixiang.github.io/StemBind/" target="_blank" rel="noopener">Project page</a> <a href="https://github.com/hexixiang/StemBind" target="_blank" rel="noopener">Code</a> <a href="https://huggingface.co/datasets/user48271/Stembind" target="_blank" rel="noopener">Dataset</a></p>
+        </div>
+      </article>
+
+      <article class="paper" id="mt-sdpo">
+        <a class="figure" href="https://arxiv.org/abs/2609.02548" target="_blank" rel="noopener"><img src="images/mt-sdpo.webp" width="840" height="450" loading="lazy" alt="Routing by domain label misleads the student; answer-verified teachers give correct feedback"></a>
+        <div>
+          <h3><a href="https://arxiv.org/abs/2609.02548" target="_blank" rel="noopener">Learn from Whoever Is Right: Answer-Verified Multi-Teacher Distillation for Multi-Domain LLMs</a></h3>
+          <p class="authors">Xixiang He, <b>Xingming Li</b>, Baiqi Wu, Qiyao Sun, Xuanyu Ji, Ao Cheng, Qingyong Hu</p>
+          <p class="venue">arXiv preprint, 2026</p>
+          <p class="more"><a href="https://arxiv.org/abs/2609.02548" target="_blank" rel="noopener">Paper</a> <a href="https://github.com/hexixiang/MT-SDPO" target="_blank" rel="noopener">Code</a></p>
+        </div>
+      </article>
+
+      <article class="paper" id="avspo">
+        <a class="figure" href="https://arxiv.org/abs/2605.21125" target="_blank" rel="noopener"><img src="images/avspo.webp" width="661" height="510" loading="lazy" alt="Scatter plot: a higher early advantage collapse rate predicts lower final MATH-500 accuracy"></a>
+        <div>
+          <h3><a href="https://arxiv.org/abs/2605.21125" target="_blank" rel="noopener">Advantage Collapse in Group Relative Policy Optimization: Diagnosis and Mitigation</a></h3>
+          <p class="authors">Xixiang He, Qiyao Sun, Ao Cheng, <b>Xingming Li</b>, Xuanyu Ji, Hailun Lu, Runke Huang, Qingyong Hu</p>
+          <p class="venue"><b>ICML 2026</b></p>
+          <p class="more"><a href="https://arxiv.org/abs/2605.21125" target="_blank" rel="noopener">Paper</a> <a href="https://qingyonghu.github.io/AVSPO/" target="_blank" rel="noopener">Project page</a></p>
+        </div>
+      </article>
+
+      <article class="paper" id="calrd">
+        <a class="figure" href="https://arxiv.org/abs/2606.17953" target="_blank" rel="noopener"><img src="images/calrd.webp" width="840" height="424" loading="lazy" alt="Early layers favor the visual answer, late layers switch to the conflicting text answer"></a>
+        <div>
+          <h3><a href="https://arxiv.org/abs/2606.17953" target="_blank" rel="noopener">MLLMs Get It Right, Then Get It Wrong: Tracing and Correcting Late-Layer Textual Bias</a></h3>
+          <p class="authors"><b>Xingming Li</b>, Ao Cheng, Qiyao Sun, Xixiang He, Xuanyu Ji, Runke Huang, Qingyong Hu</p>
+          <p class="venue"><b>IJCAI 2026</b></p>
+          <p class="more"><a href="https://arxiv.org/abs/2606.17953" target="_blank" rel="noopener">Paper</a> <a href="https://qingyonghu.github.io/CALRD/" target="_blank" rel="noopener">Project page</a></p>
+        </div>
+      </article>
+
+      <article class="paper" id="interaction2eval">
+        <a class="figure" href="https://link.springer.com/chapter/10.1007/978-3-032-29744-0_18" target="_blank" rel="noopener"><img src="images/interaction2eval.webp" width="840" height="426" loading="lazy" alt="Interaction2Eval turns classroom recordings into transcripts, rubric scores and feedback"></a>
+        <div>
+          <h3><a href="https://link.springer.com/chapter/10.1007/978-3-032-29744-0_18" target="_blank" rel="noopener">When AI Meets Early Childhood Education: Large Language Models as Assessment Teammates in Chinese Preschools</a></h3>
+          <p class="authors"><b>Xingming Li</b>, Runke Huang, Yanan Bao, Yuye Jin, Yuru Jiao, Qingyong Hu</p>
+          <p class="venue"><b>AIED 2026</b></p>
+          <p class="more"><a href="https://link.springer.com/chapter/10.1007/978-3-032-29744-0_18" target="_blank" rel="noopener">Paper</a> <a href="https://arxiv.org/abs/2603.24389" target="_blank" rel="noopener">arXiv</a> <a href="https://qingyonghu.github.io/Interaction2Eval/" target="_blank" rel="noopener">Project page</a></p>
+        </div>
+      </article>
+
+      <article class="paper" id="enc-bench">
+        <a class="figure" href="https://arxiv.org/abs/2603.22763" target="_blank" rel="noopener"><img src="images/enc-bench.webp" width="680" height="510" loading="lazy" alt="ENC-Bench questions on symbols, positions, bearings and routes around an electronic navigational chart"></a>
+        <div>
+          <h3><a href="https://arxiv.org/abs/2603.22763" target="_blank" rel="noopener">ENC-Bench: A Benchmark for Evaluating Multimodal Large Language Models in Electronic Navigational Chart Understanding</a></h3>
+          <p class="authors">Ao Cheng, <b>Xingming Li</b>, Xuanyu Ji, Xixiang He, Qiyao Sun, Chunping Qiu, Runke Huang, Qingyong Hu</p>
+          <p class="venue"><b>CVPR 2026</b>, <em>Highlight</em></p>
+          <p class="more"><a href="https://arxiv.org/abs/2603.22763" target="_blank" rel="noopener">Paper</a> <a href="https://qingyonghu.github.io/ENC-Bench/" target="_blank" rel="noopener">Project page</a> <a href="https://huggingface.co/datasets/njeqwj33/ENC-Bench" target="_blank" rel="noopener">Dataset</a></p>
+        </div>
+      </article>
+
+      <article class="paper" id="hallucination-detection">
+        <a class="figure" href="https://ojs.aaai.org/index.php/AAAI/article/view/40595" target="_blank" rel="noopener"><img src="images/hallucination-detection.webp" width="840" height="473" loading="lazy" alt="Two models give similar answers with low semantic entropy, but only one of them is certain"></a>
+        <div>
+          <h3><a href="https://ojs.aaai.org/index.php/AAAI/article/view/40595" target="_blank" rel="noopener">Efficient Hallucination Detection: Adaptive Bayesian Estimation of Semantic Entropy with Guided Semantic Exploration</a></h3>
+          <p class="authors">Qiyao Sun, <b>Xingming Li</b>, Xixiang He, Ao Cheng, Xuanyu Ji, Hailun Lu, Runke Huang, Qingyong Hu</p>
+          <p class="venue"><b>AAAI 2026</b>, <em>Oral</em></p>
+          <p class="more"><a href="https://ojs.aaai.org/index.php/AAAI/article/view/40595" target="_blank" rel="noopener">Paper</a> <a href="https://arxiv.org/abs/2603.22812" target="_blank" rel="noopener">arXiv</a> <a href="https://qingyonghu.github.io/Efficient-Hallucination-Detection/" target="_blank" rel="noopener">Project page</a></p>
+        </div>
+      </article>
+
+      <article class="paper plain" id="toolfive">
+        <div>
+          <h3><a href="https://doi.org/10.1109/ICASSP49660.2025.10887544" target="_blank" rel="noopener">ToolFiVe: Enhancing Tool-Augmented LLMs via Tool Filtering and Verification</a></h3>
+          <p class="authors">Hailun Lu, <b>Xingming Li</b>, Xuanyu Ji, Zhigang Kan, Qingyong Hu</p>
+          <p class="venue"><b>ICASSP 2025</b></p>
+          <p class="more"><a href="https://doi.org/10.1109/ICASSP49660.2025.10887544" target="_blank" rel="noopener">Paper</a></p>
+        </div>
+      </article>
+
+      <article class="paper plain" id="time-series-anomaly-detection">
+        <div>
+          <h3><a href="https://doi.org/10.1109/ICASSP49660.2025.10888204" target="_blank" rel="noopener">Frequency-enhanced Comprehensive Dependency Attention for Time Series Anomaly Detection</a></h3>
+          <p class="authors">Haonan Chen, Hongzuo Xu, Songlei Jian, Ruyi Zhang, <b>Xingming Li</b>, Zibo Yi</p>
+          <p class="venue"><b>ICASSP 2025</b></p>
+          <p class="more"><a href="https://doi.org/10.1109/ICASSP49660.2025.10888204" target="_blank" rel="noopener">Paper</a></p>
+        </div>
+      </article>
+
+    </section>
+
+  </main>
+</div>
+
+<footer>Last updated December 2026</footer>
+
+</body>
+</html>
